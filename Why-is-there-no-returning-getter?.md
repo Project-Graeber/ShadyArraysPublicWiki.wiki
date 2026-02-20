@@ -1,0 +1,1 @@
+Native C# array object have a fixed number of dimensions; NDArrays (or FloatArrays or IntArrays) do not. Therefore, translating an NDArray (which can have any number of dimensions) to a C# array does not generalize.
