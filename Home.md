@@ -16,4 +16,4 @@
 
 [[8. N:M Relationships: Join]] Because useful abstractions of the real world often do not comfortably fit whole dimensions.
 
-[9. JoinRecords and a full example](https://github.com/Project-Graeber/ShadyArrays/wiki/9.-JoinRecords-and-a-full-example) Bringing it all together
+[[9. JoinRecords and a full example]] Bringing it all together
