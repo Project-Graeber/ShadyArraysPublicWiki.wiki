@@ -1,0 +1,1 @@
+If you want to know more about ShadyArrays and actually using it for your project, shoot me a mail at 'otdewiljes' at gmail.
