@@ -1,4 +1,4 @@
-[[1. Introduction]] Whence and wherefore ShadyAgents?
+[[1. Introduction]] Whence and wherefore ShadyArrays?
 
 [[2. Basic Multidimensional Arrays]] The most straightforward use case.
 
